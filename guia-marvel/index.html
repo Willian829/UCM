@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia do universo Marvel</title>
+<meta name="claude:search" content="Guia de fã em português que explica todo o universo Marvel no cinema e na TV, de Homem de Ferro (2008) a Vingadores: Doutor Destino (2026), e o que esperar de Guerras Secretas. Tem três Terras que colidem quando você arrasta um controle, a história em dez passos, a lista de filmes e séries com filtros e ordem cronológica, e rotas de maratona. Visual de gibi em vermelho, azul, amarelo e verde. Outros nomes: linha do tempo do MCU, ordem dos filmes da Marvel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131115);--ink:light-dark(#16131a,#f4f0ea);--soft:light-dark(#5a5460,#b8b1bb);--line:light-dark(#16131a30,#ffffff30);--red:light-dark(#d9152b,#c4142a);--redt:light-dark(#c01024,#ff7f8b);--yel:light-dark(#ffc914,#eab308);--grn:light-dark(#0a6b3c,#0a5f36);--blue:#1d4ed8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}#lista,#guerras,#rota{scroll-margin-top:28px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,.big{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(32px,4.2vw,46px)}h3{font-size:25px}h4{font-size:21px;line-height:1.15}
+p{margin:0 0 12px;max-width:68ch;text-wrap:pretty}ul,ol,dl,dd{margin:0;padding:0;list-style:none}small,.m{font-size:14px;line-height:1.45}
+a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid currentColor;outline-offset:3px}section:focus{outline:none}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}.in>h2+p{margin-top:12px;font-size:17px}
+.red{background:var(--red);color:#fff}.yel{background:var(--yel);color:#16131a}.grn{background:var(--grn);color:#fff}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 48px;margin-top:28px}.c4{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px 40px}.cols>li>h3{margin-bottom:6px}
+
+.hero{padding-block:20px 28px;overflow:hidden}
+.hero .in{display:grid;gap:4px 40px;grid-template-areas:"c" "s" "t"}
+.warn{font-weight:600;background:var(--ink);color:var(--bg);padding:8px 12px;font-size:15px;line-height:1.4;max-width:none}
+.copy{grid-area:c}.copy h1{margin:18px 0 12px}.copy p:last-child{font-size:17px}
+#sky{grid-area:s;display:block;width:100%;height:auto;max-height:62vh;overflow:visible}
+#sky text{font-family:Anton,"Arial Narrow",Impact,sans-serif;text-anchor:middle}#sky .w{font-size:21px}@media(max-width:700px){#sky .w{font-size:32px}}
+.ctl{grid-area:t}.ctl label{font-weight:700}.ctl p{min-height:6.4em;margin:0}
+@media(min-width:900px){.hero .in{grid-template:"c s" auto "t s" 1fr/minmax(0,4.5fr) minmax(0,6.5fr)}#sky{max-height:none;width:calc(100% + 3vw)}h1{font-size:clamp(34px,4.1vw,52px)}.hero{padding-block:32px 36px}}
+input[type=range]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;background:none;margin:4px 0;cursor:grab}
+input[type=range]::-webkit-slider-runnable-track{height:8px;background:var(--ink);border-radius:9px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-13px;border-radius:50%;background:var(--red);border:4px solid var(--bg);box-shadow:0 0 0 3px var(--ink)}
+input[type=range]::-moz-range-track{height:8px;background:var(--ink);border-radius:9px}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--red);border:4px solid var(--bg);box-shadow:0 0 0 3px var(--ink)}
+
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;background:var(--ink);color:var(--bg);padding-left:max(5vw,16px,(100% - 1240px)/2);padding-right:max(5vw,16px,(100% - 1240px)/2);z-index:2}
+nav a{flex:none;padding:12px 12px;min-height:44px;font-weight:600;text-decoration:none}nav a:first-child{margin-left:-12px}nav a:hover{text-decoration:underline}
+@media(min-width:900px){nav{position:sticky;top:0}html{scroll-padding-top:47px}}@media(max-width:1120px){nav{gap:0}nav a{padding:12px 9px;font-size:15px}nav a:first-child{margin-left:-9px}}
+
+.fio{columns:2 400px;column-gap:56px;margin-top:28px;counter-reset:n}
+.fio li{counter-increment:n;break-inside:avoid;display:grid;grid-template-columns:60px minmax(0,1fr);padding:18px 0;border-top:2px solid #ffffff66}
+.fio li::before{content:counter(n);font:400 42px/1 Anton,Impact,sans-serif}
+.fio p{margin:6px 0}.fio small{font-weight:600}
+dt{font:400 21px/1.2 Anton,Impact,sans-serif;margin-bottom:4px}
+.terra li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 16px;align-items:start}
+.terra i{width:64px;height:64px;border-radius:50%;border:3px solid var(--ink)}
+.terra p{margin:4px 0 0}
+.a{background:#d9152b}.b{background:#1d4ed8}.c{background:#ffc914}
+
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px;align-items:center}
+.seg button{min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;color:var(--ink);font:600 16px Archivo,Arial,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg span{font-weight:700;width:100%}
+.ph{display:grid;gap:4px 32px;margin-top:44px}.ph p{margin:0}
+.rows{columns:2 420px;column-gap:56px;margin-top:14px}
+.it{break-inside:avoid;display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 16px;padding:14px 0 6px;border-top:2px solid var(--line)}
+.it b{display:block;font:400 19px/1.15 Anton,Impact,sans-serif}.it .m{color:var(--soft);margin:3px 0 6px}
+.tag{font:600 14px/1 Archivo,Arial,sans-serif;white-space:nowrap}
+.tag::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--redt)}
+.tag.v::before{background:none;box-shadow:inset 0 0 0 3px var(--redt)}
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:12px}
+
+.beat{counter-reset:n}.beat li{counter-increment:n;display:grid;grid-template-columns:44px minmax(0,1fr);padding:14px 0;border-top:2px solid #ffffff55}
+.beat li::before{content:counter(n);font:400 28px/1.1 Anton,Impact,sans-serif}.beat p{margin:0}
+.duo{display:grid;gap:36px 64px;margin-top:28px}@media(min-width:900px){.duo{grid-template-columns:minmax(0,4fr) minmax(0,6fr)}}
+.duo h3{margin-bottom:8px}.duo h3:not(:first-child){margin-top:26px}
+.who h3{border-top:2px solid;padding-top:12px;margin-bottom:8px}.who p{margin:0 0 10px}
+.xp li{padding:12px 0;border-top:2px solid var(--line)}.xp h3{margin-bottom:12px}.xp strong{display:block}
+.xp .s1{color:var(--redt)}
+.date{display:grid;grid-template-columns:minmax(110px,150px) minmax(0,1fr);gap:0 16px}
+.date dt,.date dd{border-top:2px solid var(--line);padding:10px 0;margin:0}.date .now{color:var(--redt)}.date dd.now{font-weight:700}
+.count{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin:18px 0 0}.count .big{font-size:64px;color:var(--redt)}
+.rt{padding:20px 0;border-top:2px solid var(--line)}.rt .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;align-items:baseline}
+.bar{height:18px;background:var(--red);margin:10px 0 12px;min-width:6px}
+.src a{overflow-wrap:anywhere}.src li{padding:4px 0}
+</style>
+</head>
+<body>
+
+<header class="band hero"><div class="in">
+<div class="copy">
+<p class="warn">Contém spoilers de tudo, inclusive do final de Vingadores: Doutor Destino, que estreou em dezembro de 2026.</p>
+<h1>O universo Marvel, do Homem de Ferro a Guerras Secretas</h1>
+<p>São 39 filmes, 30 séries e 3 especiais contando uma história só: os heróis mexem no tempo para vencer Thanos, e a conta chega quando o multiverso desmorona nas mãos do Doutor Destino.</p>
+</div>
+<svg id="sky" viewBox="20 14 762 664" role="img" aria-label="Três Terras se aproximam, colidem e viram o Mundo Bélico"></svg>
+<div class="ctl">
+<label for="t">Arraste para aproximar os mundos</label>
+<input type="range" id="t" min="0" max="100" value="34">
+<p id="cap" aria-live="polite"></p>
+</div>
+</div></header>
+
+<nav aria-label="Seções"><a href="#historia">A história</a><a href="#palavras">Palavras-chave</a><a href="#lista">Filmes e séries</a><a href="#fora">Outros universos</a><a href="#destino">Doutor Destino</a><a href="#guerras">Guerras Secretas</a><a href="#rota">O que assistir</a><a href="#fontes">Fontes</a></nav>
+
+<section class="band red" id="historia"><div class="in">
+<h2>A história inteira em dez passos</h2>
+<p>Cada passo causa o seguinte. Se você só ler uma parte desta página, leia esta.</p>
+<ol class="fio">
+<li><div><h3>Tony Stark vira o Homem de Ferro</h3><p>Um fabricante de armas constrói uma armadura para fugir do cativeiro e conta ao mundo quem é. Nick Fury, da S.H.I.E.L.D., começa a procurar outros como ele.</p><small>Homem de Ferro (2008)</small></div></li>
+<li><div><h3>Loki ataca Nova York e nascem os Vingadores</h3><p>Homem de Ferro, Capitão América, Thor, Hulk, Viúva Negra e Gavião Arqueiro vencem juntos. Quem enviou Loki foi Thanos, que quer as seis Joias do Infinito.</p><small>Os Vingadores (2012)</small></div></li>
+<li><div><h3>A equipe se parte</h3><p>Tony cria Ultron, que arrasa a cidade de Sokovia. A ONU decide controlar os heróis. Tony aceita, Steve Rogers recusa, e os dois acabam lutando.</p><small>Era de Ultron (2015) e Guerra Civil (2016)</small></div></li>
+<li><div><h3>Thanos vence</h3><p>Com os heróis divididos, ele junta as Joias, estala os dedos e metade dos seres vivos desaparece.</p><small>Guerra Infinita (2018)</small></div></li>
+<li><div><h3>Os Vingadores voltam no tempo</h3><p>Cinco anos depois, buscam as Joias no passado e trazem todos de volta. Tony morre para derrotar Thanos. Steve vai devolver as Joias e resolve ficar nos anos 1940 com Peggy Carter.</p><small>Ultimato (2019)</small></div></li>
+<li><div><h3>Um Loki escapa e o multiverso se abre</h3><p>Ele foge no meio do plano e descobre a AVT, a agência que eliminava toda linha do tempo alternativa. Quando ela perde o controle, os universos se multiplicam, e Loki passa a segurar todos sozinho, no fim dos tempos.</p><small>Loki (2021 a 2023)</small></div></li>
+<li><div><h3>Os universos começam a vazar</h3><p>Três Homens-Aranha na mesma cidade, Wanda caçando os filhos em outras Terras, Deadpool tentando salvar a dele. O Doutor Estranho aprende que dois universos podem colidir.</p><small>Sem Volta para Casa, Multiverso da Loucura, Deadpool &amp; Wolverine</small></div></li>
+<li><div><h3>Steve e Peggy se escondem na Terra errada</h3><p>Para fugir da AVT, o casal é levado por Loki à Terra-828, a do Quarteto Fantástico. A chegada, ao que tudo indica, provoca o acidente que mata a mulher e o filho de Victor von Doom.</p><small>Ultimato: Encore e Doutor Destino (2026)</small></div></li>
+<li><div><h3>Destino derruba o multiverso</h3><p>Ele mata Loki, arranca o Coração do Mundo e deixa os universos baterem uns nos outros até sobrarem três.</p><small>Doutor Destino (2026)</small></div></li>
+<li><div><h3>Só resta o Mundo Bélico</h3><p>Destino vence. Reina como Deus Imperador em um planeta feito de retalhos, onde os heróis vivem com memórias trocadas. Entre os capturados, só Steve lembra de tudo.</p><small>Daqui parte Guerras Secretas (2027)</small></div></li>
+</ol>
+</div></section>
+
+<section class="band" id="palavras"><div class="in">
+<h2>Oito palavras que destravam os filmes</h2>
+<dl class="cols c4">
+<div><dt>Joias do Infinito</dt><dd>Seis pedras que comandam espaço, mente, realidade, poder, tempo e alma. Quem junta todas controla a existência.</dd></div>
+<div><dt>Estalo</dt><dd>O gesto de Thanos que apagou metade da vida em 2018. As vítimas voltaram em 2023 sem envelhecer.</dd></div>
+<div><dt>Variante</dt><dd>Outra versão da mesma pessoa, vinda de outra linha do tempo. O Loki da série é uma.</dd></div>
+<div><dt>AVT</dt><dd>Autoridade de Variância Temporal, a polícia do tempo. Em inglês, TVA. Aparece destruída em Doutor Destino.</dd></div>
+<div><dt>Incursão</dt><dd>O choque entre dois universos. Acontece nas Terras e acaba com um deles, ou com os dois.</dd></div>
+<div><dt>Ser-âncora</dt><dd>Alguém tão importante que, quando morre, o universo dele definha. Na Terra-10005, era Logan, o Wolverine.</dd></div>
+<div><dt>Mutante</dt><dd>Quem nasce com o gene X. Na Terra-616, os primeiros revelados foram Kamala Khan e Namor, em 2022.</dd></div>
+<div><dt>Coração do Mundo</dt><dd>O núcleo da árvore em que Loki transformou o multiverso. Destino o usa como semente do Mundo Bélico.</dd></div>
+</dl>
+<h2 style="margin-top:56px">As Terras que importam</h2>
+<ul class="cols terra">
+<li><i class="a"></i><div><h3>Terra-616</h3><p>O universo principal: Vingadores, Wakanda, Guardiões. Acaba no choque com a 828.</p></div></li>
+<li><i class="b"></i><div><h3>Terra-828</h3><p>Casa do Quarteto Fantástico e de Victor von Doom. Acaba no choque com a 616.</p></div></li>
+<li><i class="c"></i><div><h3>Terra-10005</h3><p>X-Men da antiga Fox, Deadpool e Wolverine. Destruída pelo canhão que deveria protegê-la.</p></div></li>
+<li><i></i><div><h3>Terra-1127</h3><p>O Homem-Aranha de Tobey Maguire. Destruída por uma bomba dos X-Men.</p></div></li>
+<li><i></i><div><h3>Terra-838</h3><p>Os Illuminati de Multiverso da Loucura. Não está entre as três que sobraram.</p></div></li>
+<li><i></i><div><h3>Terra-1438</h3><p>De onde foge o novo Tony Stark, quando ela é destruída em uma incursão.</p></div></li>
+</ul>
+</div></section>
+
+<section class="band" id="lista" style="padding-top:0"><div class="in">
+<h2>Todos os filmes e séries</h2>
+<p>O que acontece em cada um e por que importa. Na ordem de lançamento, o ano grande é o da estreia; na cronologia, é o ano em que a história se passa. A lista é longa: se preferir continuar a história, <a href="#destino">pule para Doutor Destino</a>.</p>
+<div class="seg" id="fil" role="group" aria-label="Filtro"><span>Mostrar</span><button data-v="all" aria-pressed="true">Tudo</button><button data-v="f">Filmes</button><button data-v="s">Séries e especiais</button><button data-v="i">Essenciais e recomendados</button></div>
+<div class="seg" id="ord" role="group" aria-label="Ordem"><span>Em ordem de</span><button data-v="r" aria-pressed="true">Lançamento</button><button data-v="c">Cronologia da história</button></div>
+<p class="key"><span class="tag">Essencial</span><span class="tag v">Recomendado</span></p>
+<div id="out"></div>
+</div></section>
+
+<section class="band yel" id="fora"><div class="in">
+<h2>Filmes de fora que entraram na história</h2>
+<p>Durante anos, Fox e Sony fizeram seus próprios filmes com personagens da Marvel. A Disney comprou a Fox em 2019, e o multiverso virou a ponte entre todos eles.</p>
+<ul class="cols">
+<li><h3>X-Men, de 2000 a 2020</h3><p>São 13 filmes, contando Wolverine e Deadpool. É a Terra-10005. Se for ver poucos, escolha X-Men, X-Men 2, Dias de um Futuro Esquecido e Logan.</p></li>
+<li><h3>Homem-Aranha de Tobey Maguire, de 2002 a 2007</h3><p>Três filmes. Ele volta em Sem Volta para Casa e abre Doutor Destino defendendo a Terra-1127.</p></li>
+<li><h3>Homem-Aranha de Andrew Garfield, 2012 e 2014</h3><p>Dois filmes. O encontro com os outros dois acontece em Sem Volta para Casa.</p></li>
+<li><h3>Quarteto Fantástico antigo, de 2005 a 2015</h3><p>Três filmes. Chris Evans foi o Tocha Humana nos dois primeiros e repete o papel em Deadpool &amp; Wolverine.</p></li>
+<li><h3>Venom e companhia, de 2018 a 2024</h3><p>Seis filmes da Sony. Venom só faz uma ponta em Sem Volta para Casa. Dá para pular.</p></li>
+</ul>
+</div></section>
+
+<section class="band grn" id="destino"><div class="in">
+<h2>Vingadores: Doutor Destino, passo a passo</h2>
+<div class="duo">
+<div>
+<h3>Quem é ele</h3>
+<p>Victor von Doom é gênio, feiticeiro e ditador da Latvéria na Terra-828. Foi amigo de faculdade de Reed Richards, o Senhor Fantástico.</p>
+<h3>Por que ele faz isso</h3>
+<p>A mulher dele, Valeria, e o filho, Malachi, morreram em um acidente que a chegada de Steve e Peggy parece ter causado. Destino saiu desfigurado e culpa Steve. A resposta dele é derrubar o multiverso e reescrever a realidade, com ele no comando.</p>
+<h3>Do que ele precisa</h3>
+<p>Três coisas: o Coração do Mundo tirado de Loki, a colisão dos dois últimos universos e o sacrifício de alguém puro.</p>
+<h3>Ele é um Tony Stark?</h3>
+<p>Tem o rosto de Tony, e é isso que faz Thor hesitar. Parte da imprensa entendeu que é uma variante, porque Destino diz ter enterrado milhares de Starks. Kevin Feige, chefe do Marvel Studios, diz que não é. Guerras Secretas deve contar mais.</p>
+</div>
+<ol class="beat">
+<li><p>Os X-Men e a Terra-1127 entram em guerra para sobreviver a uma incursão. Magneto detona uma bomba e apaga o mundo do Homem-Aranha de Tobey Maguire. Sobram três universos.</p></li>
+<li><p>Reed pede ajuda ao velho amigo Destino: três canhões, um em cada Terra, para empurrar os mundos para longe. Steve sai do esconderijo para convencer os Vingadores de Sam Wilson e os Novos Vingadores.</p></li>
+<li><p>Thor e Steve vão ao fim dos tempos atrás de Loki. Encontram o irmão morto, a AVT em ruínas e a prova de que foi Destino.</p></li>
+<li><p>Descoberto, Destino vira os canhões contra a Terra dos X-Men. Scott Lang, o Homem-Formiga, morre para destruir um deles. Ciclope fica para trás segurando os robôs Sentinelas, e a Terra-10005 explode.</p></li>
+<li><p>Destino sequestra Peggy e James, o filho dela com Steve. Os heróis invadem a fortaleza dele para recuperar o Coração do Mundo e descobrem um porão cheio de prisioneiros de vários universos.</p></li>
+<li><p>Com o poder de Odin, Thor quase ganha. Arranca a máscara, vê o rosto do amigo morto, para por um segundo e leva o golpe fatal. Steve tenta chamar o Mjolnir e descobre que não é mais digno.</p></li>
+<li><p>Na Terra-616, Magneto, Shang-Chi, Namor e o Sentinela seguram os dois últimos mundos por algum tempo. As bruxas de Destino acabam com a resistência.</p></li>
+<li><p>Destino sacrifica James e cria o Mundo Bélico. O Quarteto Fantástico o serve sem lembrar quem era. Steve é jogado em uma arena. Então uma cápsula da Stark Solutions cai do céu com um Tony Stark vivo dentro.</p></li>
+<li><p>Na cena pós-créditos, Hulks Vermelhos cavalgam dinossauros. É um dos reinos do novo planeta.</p></li>
+</ol>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Quem morreu e quem sobrou</h2>
+<p>O filme deixa alguns destinos no ar, e as listas publicadas não batem entre si.</p>
+<div class="cols c4 who">
+<div><h3>Morreram</h3><p>Loki, Homem-Formiga, Ciclope, Noturno, Thor e James Rogers. Mobius, da AVT, morre fora de cena.</p></div>
+<div><h3>As fontes divergem</h3><p>Fera, Mística e Professor Xavier. Foi o último papel de Patrick Stewart, que morreu em outubro de 2026.</p></div>
+<div><h3>Sumiram na colisão</h3><p>Yelena, Shang-Chi, Namor, Magneto, Gambit e Sentinela são dados como mortos, sem confirmação. Florence Pugh (Yelena) e Simu Liu (Shang-Chi) já foram ligados ao próximo filme.</p></div>
+<div><h3>Presos por Destino</h3><p>Sam Wilson, Bucky, Shuri, Hulk, Homem-Aranha, Doutor Estranho, Wong, Capitã Marvel, Monica Rambeau, Wanda, Deadpool, Wolverine, John Walker, Guardião Vermelho, Fantasma, Joaquin Torres (o novo Falcão), o Quarteto, Franklin, Steve e Peggy.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="guerras" style="padding-top:0"><div class="in">
+<h2>O que esperar de Guerras Secretas</h2>
+<p>A Marvel trata Doutor Destino como o fim de uma era e Guerras Secretas como o começo da próxima. O filme fecha a Saga do Multiverso e deixa a casa arrumada para os X-Men.</p>
+<p class="count"><span class="big" id="dias">2027</span><span id="diast">estreia prevista para 16 de dezembro de 2027 no Brasil</span></p>
+<div class="cols xp">
+<div><h3>Confirmado</h3><ul>
+<li>Estreia em 17 de dezembro de 2027 nos Estados Unidos. A previsão para o Brasil é dia 16.</li>
+<li>Direção de Anthony e Joe Russo. Robert Downey Jr. segue como Destino.</li>
+<li>A história se passa no Mundo Bélico, um planeta dividido em reinos.</li>
+<li>O tom muda para alta fantasia, segundo Joe Russo, e nesse mundo vale a lei do mais forte.</li>
+<li>Depois do filme, haverá um universo só e uma linha do tempo só, com novos atores nos X-Men. Kevin Feige admite trocar o elenco de outros personagens também.</li>
+<li>Parte já foi gravada junto com Doutor Destino. O grosso das filmagens começa na virada do ano, segundo Kevin Feige.</li>
+</ul></div>
+<div><h3>Dito pelo elenco ou pela imprensa</h3><ul>
+<li>Chris Evans volta como Steve, agora o gladiador Nômade.</li>
+<li>Pedro Pascal, Vanessa Kirby, Joseph Quinn e Ebon Moss-Bachrach voltam como um Quarteto a serviço de Destino.</li>
+<li>Também aparecem ligados ao filme Anthony Mackie, Florence Pugh, Simu Liu, Letitia Wright, Tom Holland, Hayley Atwell, Benedict Cumberbatch, Paul Bettany e Samuel L. Jackson.</li>
+<li>Sadie Sink repete Jean Grey, a mutante de Um Novo Dia.</li>
+<li>Noah Jupe tem um papel importante que ninguém revelou.</li>
+<li>Ryan Gosling estrearia como Motoqueiro Fantasma antes do filme solo. Sem confirmação.</li>
+<li>A filmagem principal começaria em 6 de janeiro, com quatro dias na Espanha em fevereiro.</li>
+<li>Os diretores estimaram cerca de três horas de duração em 2025.</li>
+<li>Circula um rumor de adiamento para 2028. A Disney não confirmou, e Kevin Feige manteve a data.</li>
+</ul></div>
+<div><h3>Apostas, a partir da HQ de 2015</h3><ul>
+<li><strong class="s1">Muito provável</strong>Steve e o novo Tony lideram a revolta. São os dois que chegam ao Mundo Bélico com a memória inteira.</li>
+<li><strong class="s1">Muito provável</strong>Reed recupera a memória e enfrenta Destino. Na HQ, os dois duelam e é Reed quem refaz o multiverso, com ajuda do Homem Molecular.</li>
+<li><strong class="s1">Provável</strong>Franklin, filho de Reed e Sue, é a chave da reconstrução. Destino fez questão de capturá-lo, e na HQ ele imagina os universos novos.</li>
+<li><strong class="s1">Provável</strong>Mortos voltam diferentes. Se a realidade é reescrita, dá para trazer personagens de volta ou trocar atores.</li>
+<li><strong class="s1">Possível</strong>A última cena apresenta os novos X-Men, já que o filme deles vem em seguida.</li>
+</ul></div>
+</div>
+<h3 style="margin-top:44px">O que estreia até lá, e o que vem depois</h3>
+<dl class="date" style="margin-top:12px">
+<dt>Jan 2027</dt><dd>Seu Amigão da Vizinhança: Homem-Aranha, 2ª temporada</dd>
+<dt>Mar 2027</dt><dd>Demolidor: Renascido, 3ª temporada</dd>
+<dt>Out 2027</dt><dd>Marvel Zumbis, 2ª temporada</dd>
+<dt class="now">Dez 2027</dt><dd class="now">Vingadores: Guerras Secretas</dd>
+<dt>Mai 2028</dt><dd>X-Men, com novo elenco. Abre a Saga Mutante, nome da próxima fase longa da Marvel</dd>
+<dt>Jul 2028</dt><dd>Motoqueiro Fantasma, com Ryan Gosling</dd>
+<dt>Dez 2028</dt><dd>Pantera Negra 3, com David Jonsson no papel principal</dd>
+</dl>
+</div></section>
+
+<section class="band" id="rota" style="padding-top:0"><div class="in">
+<h2>Quanto assistir até a estreia</h2>
+<p>Quatro rotas, da mais curta à completa. As horas das séries são aproximadas, pela duração média dos episódios.</p>
+<div id="rts" style="margin-top:24px"></div>
+</div></section>
+
+<section class="band red" id="fontes"><div class="in">
+<h2>Fontes</h2>
+<p>Consultadas em 28 de dezembro de 2026. As apostas sobre Guerras Secretas são leitura deste guia, não informação da Marvel.</p>
+<ul class="cols src">
+<li><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Avengers:_Doomsday">Avengers: Doomsday</a>, Wikipedia</li>
+<li><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Avengers:_Secret_Wars">Avengers: Secret Wars</a>, Wikipedia</li>
+<li><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films">Lista de filmes do MCU</a>, Wikipedia</li>
+<li><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Outline_of_the_Marvel_Cinematic_Universe">Lista de séries e especiais do MCU</a>, Wikipedia</li>
+<li><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline">Cronologia do MCU</a>, Wikipedia</li>
+<li><a target="_blank" rel="noopener" href="https://www.techtudo.com.br/noticias/2026/12/vingadores-doutor-destino-veja-final-explicado-do-filme-da-marvel-streaming.ghtml">Final explicado de Doutor Destino</a>, TechTudo</li>
+<li><a target="_blank" rel="noopener" href="https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-who-dies/">Quem morre em Doomsday</a>, GamesRadar</li>
+<li><a target="_blank" rel="noopener" href="https://www.gamesradar.com/entertainment/marvel-movies/how-does-avengers-doomsday-set-up-avengers-secret-wars/">Como Doomsday prepara Secret Wars</a>, GamesRadar</li>
+<li><a target="_blank" rel="noopener" href="https://exame.com/pop/apos-doutor-destino-quando-estreia-vingadores-guerras-secretas/">Estreia de Guerras Secretas no Brasil</a>, Exame</li>
+<li><a target="_blank" rel="noopener" href="https://www.avclub.com/joe-russo-explains-avengers-doomsday-post-credits-scene-marvel-studios">Joe Russo sobre a cena pós-créditos</a>, AV Club</li>
+<li><a target="_blank" rel="noopener" href="https://www.denofgeek.com/comics/marvels-secret-wars-ending-explained">O final da HQ de 2015</a>, Den of Geek</li>
+<li><a target="_blank" rel="noopener" href="https://thewaltdisneycompany.com/news/marvel-studios-comic-con-2026/">Anúncios da Comic-Con 2026</a>, Disney</li>
+</ul>
+<p style="margin-top:28px"><strong>Guia de fã, não oficial.</strong> Personagens e títulos pertencem à Marvel e à Disney. Datas de estreia futuras são as dos Estados Unidos, salvo quando indicado, e podem mudar.</p>
+</div></section>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+
+/* atalhos internos: rolam a página mesmo dentro de um quadro */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();const s=$(a.getAttribute('href'));s.scrollIntoView();s.tabIndex=-1;s.focus({preventScroll:true})});
+
+/* ---------- colisão ---------- */
+const land=[[-77,8,-72,12,-62,10,-52,5,-50,0,-35,-6,-39,-15,-41,-22,-48,-26,-53,-33,-58,-38,-65,-42,-68,-50,-72,-53,-74,-45,-73,-37,-71,-30,-70,-18,-76,-14,-81,-5,-80,1],
+[-168,66,-156,71,-125,70,-110,68,-95,72,-82,68,-94,59,-82,55,-78,62,-65,59,-56,52,-66,45,-70,42,-76,35,-81,31,-80,25,-84,30,-97,28,-97,20,-90,21,-88,16,-83,10,-78,8,-85,11,-95,16,-105,20,-110,24,-114,31,-118,34,-124,40,-124,48,-132,55,-150,60,-165,55],
+[-6,36,10,37,20,32,32,31,37,21,43,12,51,12,42,-1,40,-11,35,-20,32,-28,26,-34,18,-34,12,-18,13,-8,9,4,-4,5,-13,9,-17,15,-16,24],
+[-45,60,-22,70,-20,80,-40,83,-60,80,-55,70],
+[-9,37,-9,43,-1,44,-4,48,5,53,9,57,5,60,12,66,25,71,45,67,50,45,36,36,27,37,28,41,20,40,16,38,12,44,3,42],
+[45,67,70,73,100,76,120,72,110,45,100,20,94,16,88,22,80,13,77,8,73,19,66,25,57,26,48,30,56,25,59,22,52,16,43,13,35,28,36,36,50,45],
+[44,-16,50,-15,47,-25,44,-24],[-5,50,1,52,-3,58,-6,56]];
+const globe=(lon0,lat0)=>{const r=Math.PI/180,s=Math.sin(lat0*r),c=Math.cos(lat0*r);return land.map(a=>{let d='',vis=0;const n=a.length/2;for(let i=0;i<n;i++)for(let k=0;k<4;k++){const j=(i+1)%n,u=k/4,lo=(a[2*i]+(a[2*j]-a[2*i])*u-lon0)*r,la=(a[2*i+1]+(a[2*j+1]-a[2*i+1])*u)*r;let x=Math.cos(la)*Math.sin(lo),y=c*Math.sin(la)-s*Math.cos(la)*Math.cos(lo);if(s*Math.sin(la)+c*Math.cos(la)*Math.cos(lo)<0){const h=Math.hypot(x,y)||1;x/=h;y/=h}else vis=1;d+=(d?'L':'M')+(x*100).toFixed(1)+' '+(-y*100).toFixed(1)}return vis?d+'Z':''}).join('')};
+const skin=(base,dark,lon,lat)=>`<circle r="100" fill="${base}"/><path d="${globe(lon,lat)}" fill="${dark}" stroke="${dark}" stroke-width="2.5" stroke-linejoin="round"/>`;
+const W={a:skin('#d9152b','#9d0a1c',-56,-10),b:skin('#1d4ed8','#12349a',-96,34),c:skin('#ffc914','#dc9f00',14,16),d:skin('#0a7a43','#06552d',84,26)};
+const shade='<path d="M81.9-57.4A100 100 0 0 1-57.4 81.9A115 115 0 0 0 81.9-57.4Z" fill="url(#dot)"/><path d="M-90 20A92 92 0 0 1 20-90" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>';
+const ball=id=>`<g id="p${id}"><use href="#w${id}"/>${shade}</g>`;
+const name=(id,n,w,f)=>`<g id="n${id}" fill="${f}"><text font-size="78">${n}</text>${w.map((l,i)=>`<text class="w" dy="${1.25+i*1.12}em">${l}</text>`).join('')}</g>`;
+const far=[[112,178,62,'1127'],[688,214,62,'838'],[404,612,50,'1438'],[66,318,22],[262,70,26],[590,74,30],[752,372,20],[742,622,26],[404,356,18]];
+const seeds=[[-62,-48],[-18,-70],[30,-64],[70,-34],[-78,4],[-34,-18],[8,-26],[44,4],[82,22],[-52,46],[-10,20],[26,42],[60,58],[-20,72],[14,82]];
+const ink='#16131a',from='acbabdacbcbaddc';
+const cells=seeds.map((s,i)=>{let p=[[-120,-120],[120,-120],[120,120],[-120,120]];seeds.forEach((q,j)=>{if(i===j)return;const f=a=>(a[0]-(s[0]+q[0])/2)*(q[0]-s[0])+(a[1]-(s[1]+q[1])/2)*(q[1]-s[1]),o=[];p.forEach((a,k)=>{const b=p[(k+1)%p.length],da=f(a),db=f(b);if(da<=0)o.push(a);if(da*db<0){const u=da/(da-db);o.push([a[0]+u*(b[0]-a[0]),a[1]+u*(b[1]-a[1])])}});p=o});const d='M'+p.map(a=>a.map(v=>v.toFixed(1)).join(' ')).join('L')+'Z';return `<clipPath id="v${i}"><path d="${d}"/></clipPath><g clip-path="url(#v${i})"><use href="#w${from[i]}" transform="translate(${s[0]*.55} ${s[1]*.55}) rotate(${i*67})"/></g><path d="${d}" fill="none" stroke="${ink}" stroke-width="2" stroke-linejoin="round"/>`}).join('');
+const star=Array.from({length:36},(_,i)=>{const r=i%2?205:i%4?318:270,a=i*Math.PI/18;return (r*Math.cos(a)).toFixed(0)+' '+(r*Math.sin(a)).toFixed(0)}).join('L');
+$('#sky').innerHTML=`<defs><pattern id="dot" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx="3.5" cy="3.5" r="2" fill="${ink}"/></pattern>${['a','b','c'].map(k=>`<clipPath id="c${k}"><circle class="k${k}"/></clipPath>`).join('')}<clipPath id="cw"><circle r="100"/></clipPath>${Object.keys(W).map(k=>`<g id="w${k}">${W[k]}</g>`).join('')}</defs>
+<g id="far" fill="none" stroke="currentColor" stroke-width="3">${far.map(f=>`<g><circle cx="${f[0]}" cy="${f[1]}" r="${f[2]}"/>${f[3]?`<text x="${f[0]}" y="${f[1]+10}" font-size="28" fill="currentColor" stroke="none">${f[3]}</text>`:''}</g>`).join('')}</g>
+<g id="tri">${ball('c')}${ball('a')}${ball('b')}
+<circle class="kb" clip-path="url(#ca)" fill="#4a1470"/><circle class="kc" clip-path="url(#ca)" fill="#f0681a"/><circle class="kc" clip-path="url(#cb)" fill="#0a7a43"/><g clip-path="url(#ca)"><circle class="kc" clip-path="url(#cb)" fill="${ink}"/></g>
+${name('c','10005',['X-Men'],ink)}${name('a','616',['Vingadores'],'#fff')}${name('b','828',['Quarteto','Fantástico'],'#fff')}</g>
+<path id="star" d="M${star}Z" fill="#fff" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/>
+<g id="bel"><g id="orb"><g clip-path="url(#cw)">${cells}</g>${shade}<circle r="100" fill="none" stroke="${ink}" stroke-width="3"/></g><text x="400" y="652" font-size="62" fill="currentColor">Mundo Bélico</text></g>`;
+const K={a:[[0,212,462,150],[.34,258,452,222],[.6,284,420,222],[.84,346,362,226],[.92,400,330,226]],b:[[0,604,474,140],[.34,562,446,214],[.6,540,414,214],[.84,458,356,222],[.92,400,330,226]],c:[[0,420,166,130],[.34,424,204,186],[.48,420,236,186],[.62,420,262,0],[1,420,262,0]]};
+const off={a:[-.42,.2],b:[.42,.2],c:[0,-.32]};
+const at=(k,t)=>{let i=1;while(i<k.length-1&&t>k[i][0])i++;const p=k[i-1],q=k[i],u=Math.min(1,Math.max(0,(t-p[0])/(q[0]-p[0])));return [1,2,3].map(j=>p[j]+(q[j]-p[j])*u)};
+const ramp=(t,a,b)=>Math.min(1,Math.max(0,(t-a)/(b-a)));
+const caps=[[.2,'Muitas Terras.','Cada desvio na história cria outra linha do tempo, e cada linha é um universo com a sua própria Terra.'],[.44,'Incursão.','Quando dois universos se encostam, as Terras são o ponto do choque, e pelo menos um dos dois deixa de existir. Em Doutor Destino, só sobram estes três.'],[.64,'Cai a primeira.','A Terra-10005, dos X-Men, é destruída pelo canhão que deveria protegê-la.'],[.88,'Restam duas.','A Terra dos Vingadores e a do Quarteto Fantástico entram em rota de colisão.'],[2,'Mundo Bélico.','Destino usa o último choque para forjar um planeta só, com retalhos dos mundos mortos. É ali que Guerras Secretas acontece.']];
+let shown='';
+const draw=t=>{for(const k of ['a','b','c']){const [x,y,r]=at(K[k],t);$('#p'+k).setAttribute('transform',`translate(${x} ${y}) scale(${r/100})`);document.querySelectorAll('#sky .k'+k).forEach(e=>{e.setAttribute('cx',x);e.setAttribute('cy',y);e.setAttribute('r',r)});const o=off[k],z=k==='a'||k==='b'?1+ramp(t,.6,.84)*.55:1,m=.3+.7*ramp(t,.08,.34);$('#n'+k).setAttribute('transform',`translate(${x+o[0]*r*z*m} ${y+o[1]*r*m}) scale(${Math.max(.85,r/222)*Math.min(1,r/130)})`)}
+[...$('#far').children].forEach((g,i)=>g.style.opacity=1-ramp(t,.05+i*.02,.12+i*.02));
+$('#tri').style.display=t<.92?'':'none';
+$('#star').setAttribute('transform',`translate(400 330) scale(${t<.95?ramp(t,.82,.92)*1.12:1.12-ramp(t,.95,1)*.5})`);$('#star').style.display=t>.82&&t<1?'':'none';
+const w=ramp(t,.92,.98);$('#bel').style.display=w?'':'none';$('#orb').setAttribute('transform',`translate(400 ${330-w*18}) scale(${w*2.55})`);$('#bel text').style.opacity=ramp(t,.96,1);
+const c=caps.find(c=>t<c[0]);if(c[1]!==shown){shown=c[1];$('#cap').innerHTML=`<strong>${c[1]}</strong> ${c[2]}`}};
+$('#t').addEventListener('input',e=>draw(e.target.value/100));draw($('#t').value/100);
+
+/* ---------- lista: id, fase, tipo, nível, título, original, ano, duração, época, texto ---------- */
+const D=[
+['hf1',1,'f',1,'Homem de Ferro','Iron Man','2008',126,'2010','Ferido por uma arma da própria empresa e sequestrado, Tony Stark constrói uma armadura e foge. No fim, assume em público que é o Homem de Ferro, e Nick Fury aparece falando em uma iniciativa chamada Vingadores.'],
+['hulk',1,'f',3,'O Incrível Hulk','The Incredible Hulk','2008',112,'2011','Bruce Banner procura uma cura enquanto foge do general Ross e luta contra o Abominável em Nova York. O cientista Samuel Sterns, daqui, vira vilão em Admirável Mundo Novo.'],
+['hf2',1,'f',3,'Homem de Ferro 2','Iron Man 2','2010',125,'2011','O reator que mantém Tony vivo está envenenando o sangue dele. Estreiam a Viúva Negra e o Máquina de Combate.'],
+['th1',1,'f',2,'Thor','Thor','2011',114,'2011','Expulso de Asgard por arrogância, o deus do trovão aprende humildade na Terra. Loki descobre que foi adotado e passa para o outro lado.'],
+['ca1',1,'f',1,'Capitão América: O Primeiro Vingador','Captain America: The First Avenger','2011',124,'1943 a 1945','Steve Rogers vira supersoldado na Segunda Guerra, vence o Caveira Vermelha e cai no gelo, longe de Peggy Carter. Acorda quase 70 anos depois. Esse romance interrompido é a raiz de Doutor Destino.'],
+['av1',1,'f',1,'Os Vingadores','The Avengers','2012',143,'2012','Loki abre um portal em Nova York para um exército alienígena, e Fury junta a equipe pela primeira vez. A cena extra mostra quem estava por trás: Thanos.'],
+['hf3',2,'f',3,'Homem de Ferro 3','Iron Man 3','2013',130,'2013','Com crises de ansiedade depois de Nova York, Tony enfrenta um Mandarim de mentira, o ator Trevor Slattery, que reaparece em Shang-Chi e em Magnum.'],
+['th2',2,'f',3,'Thor: O Mundo Sombrio','Thor: The Dark World','2013',112,'2013','Os Elfos Negros querem o Éter, que é a Joia da Realidade. Frigga morre, e Loki toma o lugar de Odin sem ninguém perceber.'],
+['ca2',2,'f',2,'Capitão América 2: O Soldado Invernal','Captain America: The Winter Soldier','2014',136,'2014','Steve descobre que a Hidra cresceu dentro da S.H.I.E.L.D. e derruba as duas. O assassino enviado contra ele é Bucky, o melhor amigo que julgava morto.'],
+['gg1',2,'f',2,'Guardiões da Galáxia','Guardians of the Galaxy','2014',122,'2014','Cinco foragidos protegem a Joia do Poder e viram equipe. É o filme que explica o que são as Joias do Infinito.'],
+['av2',2,'f',2,'Vingadores: Era de Ultron','Avengers: Age of Ultron','2015',141,'2015','A inteligência artificial criada por Tony para proteger a Terra decide acabar com a humanidade. Nasce o Visão, Wanda entra na equipe e a cidade de Sokovia é destruída.'],
+['am1',2,'f',3,'Homem-Formiga','Ant-Man','2015',117,'2015','O ladrão Scott Lang herda o traje que encolhe e conhece o Reino Quântico, que depois torna possível a viagem no tempo.'],
+['ca3',3,'f',1,'Capitão América: Guerra Civil','Captain America: Civil War','2016',147,'2016','A ONU exige controle sobre os heróis. Tony assina, Steve recusa, e a revelação de que Bucky matou os pais de Tony acaba com a equipe. Estreiam o Pantera Negra e o Homem-Aranha de Tom Holland.'],
+['ds1',3,'f',2,'Doutor Estranho','Doctor Strange','2016',115,'2016 e 2017','Um cirurgião perde o uso das mãos, estuda magia e passa a guardar a Joia do Tempo. O filme abre a porta para outras dimensões.'],
+['gg2',3,'f',3,'Guardiões da Galáxia Vol. 2','Guardians of the Galaxy Vol. 2','2017',136,'2014','Peter Quill conhece o pai, Ego, um planeta vivo que quer engolir os outros. Yondu, que criou Quill, morre para salvá-lo.'],
+['ha1',3,'f',3,'Homem-Aranha: De Volta ao Lar','Spider-Man: Homecoming','2017',133,'2016','Com Tony como tutor, Peter Parker tenta provar que está pronto e enfrenta o Abutre.'],
+['th3',3,'f',2,'Thor: Ragnarok','Thor: Ragnarok','2017',130,'2017','Hela, a irmã que Thor não conhecia, toma Asgard. Ele perde o martelo e um olho, reencontra o Hulk e sacrifica o reino para salvar o povo.'],
+['pn1',3,'f',2,'Pantera Negra','Black Panther','2018',134,'2016','T’Challa vira rei de Wakanda, enfrenta o primo Killmonger e decide abrir o país ao mundo.'],
+['av3',3,'f',1,'Vingadores: Guerra Infinita','Avengers: Infinity War','2018',149,'2018','Thanos junta as seis Joias e, com um estalo, apaga metade da vida no universo. Os heróis perdem.'],
+['am2',3,'f',3,'Homem-Formiga e a Vespa','Ant-Man and the Wasp','2018',118,'2018','Scott e Hope resgatam Janet do Reino Quântico, e ele fica preso lá na hora do estalo. A Fantasma, hoje nos Novos Vingadores, estreia aqui.'],
+['cm1',3,'f',3,'Capitã Marvel','Captain Marvel','2019',124,'1995','Carol Danvers descobre que os Kree mentiram sobre o passado dela e muda de lado. O nome Vingadores vem do codinome que ela usava como piloto.'],
+['av4',3,'f',1,'Vingadores: Ultimato','Avengers: Endgame','2019',181,'2023','Os sobreviventes buscam as Joias no passado e trazem todos de volta. Natasha e Tony morrem; Steve escolhe ficar no passado com Peggy. O relançamento Encore, de setembro de 2026, ganhou cenas que levam a Doutor Destino.'],
+['ha2',3,'f',3,'Homem-Aranha: Longe de Casa','Spider-Man: Far From Home','2019',129,'2024','De luto por Tony, Peter confia em Mysterio, que o engana e revela a identidade dele ao mundo.'],
+['wv',4,'s',2,'WandaVision','WandaVision','2021',[9,1,40],'2023','De luto pelo Visão, Wanda transforma uma cidade em seriado de TV, com marido e dois filhos criados por magia. Assume o nome de Feiticeira Escarlate.'],
+['fsi',4,'s',2,'Falcão e o Soldado Invernal','The Falcon and the Winter Soldier','2021',[6,1,55],'2024','Sam Wilson hesita em herdar o escudo e acaba aceitando ser o Capitão América. Estreiam John Walker e Valentina.'],
+['lk',4,'s',1,'Loki','Loki','2021 a 2023',[12,2,48],'Fora do tempo','O Loki que fugiu em Ultimato conhece a AVT, que mantinha uma única linha do tempo. Quando ela perde o controle, o multiverso se abre, e ele se prende a um trono no fim dos tempos para segurar todos os ramos.'],
+['vn',4,'f',3,'Viúva Negra','Black Widow','2021',134,'2016','Logo depois de Guerra Civil, Natasha reencontra a irmã de criação, Yelena Belova, e destrói a Sala Vermelha. Yelena depois entra para os Novos Vingadores.'],
+['wi',4,'s',3,'What If...?','What If...?','2021 a 2024',[26,3,33],'Outras realidades','Animação que pergunta o que mudaria se um detalhe da história fosse outro. Boa para pegar a ideia de variante.'],
+['sc',4,'f',2,'Shang-Chi e a Lenda dos Dez Anéis','Shang-Chi and the Legend of the Ten Rings','2021',132,'2024','Treinado para matar, Shang-Chi enfrenta o pai, o verdadeiro Mandarim, e herda os Dez Anéis. Em Doutor Destino, eles ajudam a segurar duas Terras em colisão.'],
+['et',4,'f',3,'Eternos','Eternals','2021',156,'2024','Imortais escondidos há 7 mil anos impedem o nascimento de um Celestial dentro da Terra. O corpo petrificado vira fonte de adamantium em Admirável Mundo Novo.'],
+['gv',4,'s',3,'Gavião Arqueiro','Hawkeye','2021',[6,1,51],'2024','No Natal, Clint Barton treina Kate Bishop. Yelena vem vingar Natasha, e o Rei do Crime reaparece.'],
+['ha3',4,'f',2,'Homem-Aranha: Sem Volta para Casa','Spider-Man: No Way Home','2021',148,'2024','Um feitiço malfeito traz vilões e os Homens-Aranha de Tobey Maguire e Andrew Garfield. Para consertar, Peter aceita que o mundo inteiro esqueça quem ele é.'],
+['cl',4,'s',3,'Cavaleiro da Lua','Moon Knight','2022',[6,1,49],'2025','Marc Spector divide o corpo com outras identidades e serve ao deus egípcio Khonshu. Funciona sozinha.'],
+['ds2',4,'f',1,'Doutor Estranho no Multiverso da Loucura','Doctor Strange in the Multiverse of Madness','2022',126,'2024','Corrompida por um livro maldito, Wanda caça a jovem America Chavez para achar os filhos em outro universo. O filme apresenta as incursões e termina com Wanda soterrada no monte Wundagore, onde Destino a encontra depois.'],
+['mm',4,'s',3,'Ms. Marvel','Ms. Marvel','2022',[6,1,44],'2025','Kamala Khan, fã da Capitã Marvel, ganha poderes com um bracelete de família e descobre que tem uma mutação.'],
+['th4',4,'f',3,'Thor: Amor e Trovão','Thor: Love and Thunder','2022',119,'2025','Gorr caça os deuses, e Jane Foster, com câncer, morre como Poderosa Thor. Thor adota Love, a menina para quem promete voltar em Doutor Destino.'],
+['sh',4,'s',3,'Mulher-Hulk: Defensora de Heróis','She-Hulk: Attorney at Law','2022',[9,1,34],'2025','Jennifer Walters, prima de Bruce Banner, defende super-humanos no tribunal. Comédia que conversa com o público e recebe o Demolidor.'],
+['lw',4,'e',3,'Lobisomem na Noite','Werewolf by Night','2022',53,'Sem data certa','Caçadores de monstros disputam uma relíquia em um especial em preto e branco, homenagem ao terror clássico.'],
+['pn2',4,'f',2,'Pantera Negra: Wakanda para Sempre','Black Panther: Wakanda Forever','2022',161,'2025','Com a morte de T’Challa, Shuri assume o manto e enfrenta Namor, mutante e rei da cidade submarina de Talokan. Os dois voltam em Doutor Destino.'],
+['gh',4,'e',3,'Guardiões da Galáxia: Especial de Festas','The Guardians of the Galaxy Holiday Special','2022',42,'2025','Mantis e Drax sequestram o ator Kevin Bacon para animar o Natal de Quill.'],
+['am3',5,'f',3,'Homem-Formiga e a Vespa: Quantumania','Ant-Man and the Wasp: Quantumania','2023',124,'2026','A família Lang cai no Reino Quântico e enfrenta Kang, então anunciado como o grande vilão da saga.'],
+['gg3',5,'f',3,'Guardiões da Galáxia Vol. 3','Guardians of the Galaxy Vol. 3','2023',150,'2026','O grupo corre para salvar Rocket e descobre a origem cruel dele. A formação clássica se despede.'],
+['is',5,'s',3,'Invasão Secreta','Secret Invasion','2023',[6,1,46],'2026','Nick Fury enfrenta um grupo de Skrulls infiltrado em governos. Maria Hill morre.'],
+['ma',5,'f',3,'As Marvels','The Marvels','2023',105,'2026','Carol, Kamala e Monica Rambeau trocam de lugar sempre que usam os poderes. Monica fecha uma fenda entre universos e fica presa do outro lado, onde encontra o Fera.'],
+['ec',5,'s',3,'Eco','Echo','2024',[5,1,44],'2025','Maya Lopez volta para a família, em Oklahoma, para escapar do Rei do Crime.'],
+['dw',5,'f',2,'Deadpool & Wolverine','Deadpool & Wolverine','2024',128,'2024, na Terra-10005','O universo de Deadpool está morrendo sem Logan. Ele busca outro Wolverine, passa pelo Vazio, onde a AVT joga o que descarta, e salva a própria Terra.'],
+['ag',5,'s',3,'Agatha Desde Sempre','Agatha All Along','2024',[9,1,39],'2026','Agatha percorre a Estrada das Bruxas com um adolescente que se revela Billy, filho de Wanda. Ele ajuda o irmão, Tommy, a renascer.'],
+['sa',5,'s',3,'Seu Amigão da Vizinhança: Homem-Aranha','Your Friendly Neighborhood Spider-Man','2025',[10,1,31],'Outra realidade','Animação em que o mentor de Peter é Norman Osborn, não Tony Stark. A 2ª temporada estreia em janeiro de 2027.'],
+['ca4',5,'f',2,'Capitão América: Admirável Mundo Novo','Captain America: Brave New World','2025',118,'2027','Sam Wilson desmonta o plano de Samuel Sterns contra o presidente Ross, que vira o Hulk Vermelho. Preso, Sterns avisa que um ataque de outros mundos está a caminho.'],
+['dr',5,'s',3,'Demolidor: Renascido','Daredevil: Born Again','2025 e 2026',[17,2,51],'2026 e 2027','Wilson Fisk vira prefeito de Nova York e caça vigilantes. Para derrubá-lo, Matt Murdock revela no tribunal que é o Demolidor. Fisk vai para o exílio e Matt, para a cadeia. A 3ª temporada sai em março de 2027.'],
+['tb',5,'f',1,'Thunderbolts*','Thunderbolts*','2025',127,'2027','Mandados para uma armadilha, Yelena, John Walker e Fantasma se juntam a Bucky, Guardião Vermelho e Bob, o Sentinela, e são apresentados como os Novos Vingadores. Na cena extra, 14 meses depois, uma nave com o número 4 chega de outro universo.'],
+['ri',5,'s',3,'Coração de Ferro','Ironheart','2025',[6,1,51],'2025','Riri Williams constrói a própria armadura em Chicago e se mete com magia. No fim, aceita um pacto com Mephisto, apontado como um dos próximos grandes vilões.'],
+['ff',6,'f',1,'Quarteto Fantástico: Primeiros Passos','The Fantastic Four: First Steps','2025',114,'1964, na Terra-828','Em uma Terra retrofuturista, o Quarteto impede Galactus de levar Franklin, o bebê superpoderoso de Reed e Sue. Quatro anos depois, Sue volta para a sala e encontra o menino com um homem de capa verde e máscara na mão.'],
+['ow',6,'s',3,'Olhos de Wakanda','Eyes of Wakanda','2025',[4,1,31],'1260 a.C. a 1896','Animação sobre agentes de Wakanda que recuperam artefatos de vibranium ao longo dos séculos.'],
+['mz',6,'s',3,'Marvel Zumbis','Marvel Zombies','2025',[4,1,34],'Outra realidade','Continuação sangrenta de um episódio de What If...?, com heróis jovens em um mundo tomado por zumbis. Volta em outubro de 2027.'],
+['mg',6,'s',3,'Magnum','Wonder Man','2026',[8,1,31],'2025 a 2027','O ator Simon Williams esconde os poderes em uma Hollywood que proíbe super-humanos. O amigo Trevor Slattery é obrigado a espioná-lo e acaba assumindo a culpa por ele.'],
+['pu',6,'e',3,'O Justiceiro: Uma Última Morte','The Punisher: One Last Kill','2026',51,'2027','Frank Castle tenta parar de matar, até a chefe do crime Ma Gnucci pôr um preço na cabeça dele.'],
+['ha4',6,'f',2,'Homem-Aranha: Um Novo Dia','Spider-Man: Brand New Day','2026',145,'2028','Quatro anos depois, ninguém sabe quem é Peter. Os poderes dele mudam, e ele enfrenta a telepata Jean Grey, que procura a irmã desaparecida. No fim, os dois se entendem e ele se reapresenta a Ned.'],
+['vq',6,'s',2,'VisionQuest','VisionQuest','2026',[8,1,60],'2028','O Visão Branco aceita as memórias do antigo Visão e reconhece Tommy como filho, enquanto Ultron ganha um corpo de novo. Na cena extra, Destino desperta Wanda para tomar o poder dela.'],
+['dd',6,'f',1,'Vingadores: Doutor Destino','Avengers: Doomsday','2026',150,'2028','Vingadores, Quarteto e X-Men se unem para salvar as três últimas Terras, e perdem. Está explicado passo a passo mais abaixo.'],
+['as',7,'l',3,'Agentes da S.H.I.E.L.D.','Agents of S.H.I.E.L.D.','2013 a 2020',[136,7,42],'Sem posição oficial','Phil Coulson, morto em Os Vingadores, volta para comandar uma equipe. As primeiras temporadas reagem aos filmes; depois a série segue sozinha.'],
+['ac',7,'l',3,'Agente Carter','Agent Carter','2015 e 2016',[18,2,42],'1946 e 1947','Peggy Carter como espiã no pós-guerra, depois de perder Steve. Vale mais agora que ela é peça central de Doutor Destino.'],
+['dv',7,'l',3,'Demolidor','Daredevil','2015 a 2018',[39,3,53],'2015 a 2017','O advogado cego Matt Murdock defende o bairro de Hell’s Kitchen contra Wilson Fisk. É a base de Demolidor: Renascido.'],
+['jj',7,'l',3,'Jessica Jones','Jessica Jones','2015 a 2019',[39,3,50],'2015 a 2018','Uma detetive com superforça enfrenta Kilgrave, que controla mentes. Ela voltou em 2026, na 2ª temporada de Demolidor: Renascido.'],
+['lc',7,'l',3,'Luke Cage','Luke Cage','2016 a 2018',[26,2,56],'2015 a 2017','Um homem de pele à prova de balas protege o Harlem.'],
+['pf',7,'l',3,'Punho de Ferro','Iron Fist','2017 e 2018',[23,2,55],'2016 e 2017','Danny Rand volta a Nova York com um poder místico e combate a organização Tentáculo.'],
+['df',7,'l',3,'Os Defensores','The Defenders','2017',[8,1,49],'2016','Demolidor, Jessica Jones, Luke Cage e Punho de Ferro juntos contra o Tentáculo.'],
+['in',7,'l',3,'Inumanos','Inhumans','2017',[8,1,42],'Sem posição oficial','A família real de uma cidade na Lua foge para o Havaí depois de um golpe. Teve só uma temporada.'],
+['ju',7,'l',3,'O Justiceiro','The Punisher','2017 a 2019',[26,2,53],'2016 a 2018','Frank Castle persegue os culpados pela morte da família.'],
+['fu',7,'l',3,'Fugitivos','Runaways','2017 a 2019',[33,3,48],'Sem posição oficial','Adolescentes descobrem que os pais fazem parte de uma sociedade criminosa.'],
+['me',7,'l',3,'Manto e Adaga','Cloak & Dagger','2018 e 2019',[20,2,45],'Sem posição oficial','Dois jovens de Nova Orleans com poderes ligados à escuridão e à luz.'],
+['he',7,'l',3,'Helstrom','Helstrom','2020',[10,1,49],'Sem posição oficial','Terror sobre os filhos de um assassino em série. Quase nada liga aos filmes.'],
+['os',8,'c',3,'Marvel One-Shots','Marvel One-Shots','2011 a 2014','5 curtas','Vários momentos','Histórias curtas lançadas com os filmes em vídeo. Uma delas, sobre Peggy Carter, abriu caminho para Agente Carter.'],
+['gr',8,'c',3,'Eu Sou Groot','I Am Groot','2022 e 2023','10 curtas','2014','Pequenas confusões do Groot bebê.'],
+['x97',8,'c',3,'X-Men ’97','X-Men ’97','2024 e 2026','19 episódios, 2 temporadas','Universo próprio','Continua o desenho dos anos 1990. É do Marvel Studios, mas fica fora desta linha do tempo e não entra na conta das 30 séries.']
+].map(a=>({id:a[0],p:a[1],k:a[2],l:a[3],t:a[4],o:a[5],y:a[6],n:a[7],w:a[8],x:a[9]}));
+const P=[,['Fase 1, de 2008 a 2012','Cada herói ganha o próprio filme, e todos se encontram em Nova York.'],['Fase 2, de 2013 a 2015','As Joias do Infinito aparecem uma a uma, e as boas intenções de Tony dão errado.'],['Fase 3, de 2016 a 2019','A equipe racha, Thanos vence e a virada custa caro. Fim da Saga do Infinito.'],['Fase 4, 2021 e 2022','Luto, novos heróis e as primeiras viagens entre universos. Começa a Saga do Multiverso, agora também em série.'],['Fase 5, de 2023 a 2025','Não há mais uma equipe oficial de Vingadores. Kang seria o grande vilão da saga; com a saída do ator, em 2023, o estúdio acelerou a troca por Destino.'],['Fase 6, de 2025 a 2027','O Quarteto Fantástico chega e o multiverso acaba. Falta só Guerras Secretas.'],['Séries da antiga Marvel Television, de 2013 a 2020','Feitas por outra divisão da Marvel. As que saíram na Netflix entraram na cronologia oficial do Disney+ em 2024. As outras não têm posição confirmada.'],['Curtas e uma animação à parte','Extras para completistas.']];
+const C=[['Antes dos Vingadores','De 1260 a.C. a 2011.','ow ca1 ac cm1 hf1 hf2 hulk th1'],['Os Vingadores originais','De 2012 a 2017.','av1 th2 hf3 ca2 gg1 gg2 gr dv jj av2 am1 lc pf df ca3 vn pn1 ha1 ju ds1 th3'],['Thanos e o estalo','De 2018 a 2023.','am2 av3 av4 wv'],['Depois de Ultimato','De 2024 a 2026.','sc fsi ha2 et ha3 ds2 gv cl pn2 ec sh mm th4 ri gh mg am3 gg3 is ma ag'],['A reta final','De 2026 a 2028.','dr ca4 tb pu ha4 vq dd'],['Fora da Terra-616','Outros universos, ou fora do tempo.','ff lk wi dw sa mz x97'],['Sem data certa','A cronologia oficial não crava a posição destes.','as in fu me he lw os']];
+const hm=m=>Math.floor(m/60)+'h'+String(m%60).padStart(2,'0');
+const len=d=>Array.isArray(d.n)?d.n[0]+' episódios'+(d.n[1]>1?', '+d.n[1]+' temporadas':''):typeof d.n==='number'?(d.n<60?d.n+' min':hm(d.n)):d.n;
+const when=(w,p='história')=>/^\d/.test(w)?p+(/ a \d/.test(w)?' de ':' em ')+w:w.toLowerCase();
+const info=d=>st.ord==='r'?when(d.w):(/^\d{4}$/.test(d.w)?'':when(d.w)+', ')+when(d.y,'lançamento');
+const big=d=>st.ord==='r'?d.y:(d.w.match(/^\d+( a\.C\.)?/)||['s/d'])[0];
+const st={fil:'all',ord:'r'};
+const KN={f:'Filme',s:'Série',l:'Série',e:'Especial',c:'Extra'};
+const row=d=>`<li class="it"><div><b>${big(d)}</b><small>${KN[d.k]}</small></div><div><h4>${d.t.replace('&','&amp;')}</h4><p class="m">${d.o!==d.t?`<i lang="en">${d.o.replace('&','&amp;')}</i>, `:''}${len(d)}, ${info(d)}</p>${d.l<3?`<span class="tag${d.l>1?' v':''}">${d.l>1?'Recomendado':'Essencial'}</span>`:''}<p>${d.x}</p></div></li>`;
+const by=Object.fromEntries(D.map(d=>[d.id,d]));
+const ok={all:()=>1,f:d=>d.k==='f',s:d=>d.k!=='f',i:d=>d.l<3};
+const list=()=>{const g=st.ord==='r'?P.map((p,i)=>[p[0],p[1],D.filter(d=>d.p===i)]).slice(1):C.map(c=>[c[0],c[1],c[2].split(' ').map(i=>by[i])]);$('#out').innerHTML=g.map(([h,s,a])=>{const v=a.filter(ok[st.fil]);return v.length?`<div class="ph"><h3>${h}</h3><p>${s}</p></div><ul class="rows">${v.map(row).join('')}</ul>`:''}).join('')};
+for(const id of ['fil','ord'])$('#'+id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st[id]=b.dataset.v;for(const x of $('#'+id).querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);list()});
+list();
+
+/* ---------- rotas e contagem ---------- */
+const mins=d=>Array.isArray(d.n)?d.n[0]*d.n[2]:typeof d.n==='number'?d.n:0;
+const left=Math.ceil((new Date(2027,11,16)-new Date())/864e5),wk=Math.max(1,left/7);
+if(left>0){$('#dias').textContent=left+(left>1?' dias':' dia');$('#diast').textContent='até a estreia prevista no Brasil, em 16 de dezembro de 2027'}
+const R=[['Rota curta','10 filmes e Loki. O mínimo para entender Doutor Destino e chegar pronto a Guerras Secretas.',d=>d.l===1,1],['Rota da história','23 filmes e 4 séries. Tudo o que move a trama principal. Somam-se à rota curta:',d=>d.l<3,2],['Marvel Studios completo','39 filmes, 18 séries e 3 especiais.',d=>'fse'.includes(d.k)],['Tudo mesmo','O pacote anterior mais as 12 séries de 2013 a 2020.',d=>d.k!=='c']];
+const T=R.map(r=>D.filter(r[2]).reduce((s,d)=>s+mins(d),0)),mx=Math.max(...T);
+const pace=m=>{m=Math.round(m/5)*5;return m<60?m+' min':hm(m).replace(/h00$/,'h')};
+$('#rts').innerHTML=R.map((r,i)=>`<div class="rt"><div class="top"><h3>${r[0]}</h3><span class="big" style="font-size:25px">${Math.round(T[i]/60)} horas</span></div><div class="bar" style="width:${(T[i]/mx*100).toFixed(1)}%"></div><p>${r[1]}${r[3]?' '+D.filter(d=>d.l===r[3]).map(d=>d.t.replace('&','&amp;')).join(', ')+'.':''}</p>${left>0?`<p class="m">Para terminar a tempo: cerca de ${pace(T[i]/wk)} por semana.</p>`:''}</div>`).join('');
+}
+</script>
+</body>
+</html>
